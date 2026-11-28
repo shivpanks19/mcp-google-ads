@@ -32,7 +32,11 @@ GSC uses **`webmasters.readonly`** scope by default on the same service account 
 
 GA4 uses **`analytics.readonly`** scope on the same service account JSON.
 
-**GA4 MCP tools:** `list_ga4_properties`, `run_ga4_report`, `get_ga4_landing_page_performance`, `get_ga4_traffic_acquisition`, `get_ga4_organic_vs_paid`, `list_ga4_conversion_events`.
+**GA4 MCP tools:**
+
+- Discovery / config: `list_ga4_properties`, `get_ga4_property_details`, `get_ga4_metadata` (all dimensions + metrics incl. custom), `list_ga4_custom_definitions`, `list_ga4_key_events`, `list_ga4_conversion_events`, `list_ga4_google_ads_links`.
+- Flexible: `run_ga4_report` (filters `sessionMedium==cpc;pagePath=~/blog`, metric filters `sessions>10`, `order_by`, `offset`, comparison period), `run_ga4_realtime_report`.
+- Presets: `get_ga4_landing_page_performance`, `get_ga4_page_performance`, `get_ga4_traffic_acquisition`, `get_ga4_organic_vs_paid`, `get_ga4_daily_trend`, `get_ga4_event_counts`, `get_ga4_audience_breakdown`, `get_ga4_google_ads_campaign_performance`, `get_ga4_ecommerce_performance`.
 
 ### Google Sheets setup
 
